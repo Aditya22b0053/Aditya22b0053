@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  B.Tech Aerospace Engineering + Minor in Machine Intelligence & Data Science  
+  B.Tech Aerospace Engineering + Minor in Center for Machine Intelligence & Data Science  
   <br/>
   Indian Institute of Technology Bombay
 </p>
